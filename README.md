@@ -6,12 +6,8 @@
 
 **An encrypted, fully offline Windows app for matchmakers**
 
-![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-14245a)
-![Electron](https://img.shields.io/badge/Electron-14245a?logo=electron&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-14245a?logo=nodedotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-14245a?logo=javascript&logoColor=white)
-![AES-256-GCM](https://img.shields.io/badge/Encryption-AES--256--GCM-ff5468)
-![Source: private](https://img.shields.io/badge/Source-private-ff5468)
+`Windows 10 | 11` `Electron` `Node.js` `JavaScript` `AES-256-GCM` `Private source`
+
 
 [Videos](#videos) · [Features](#features) · [Architecture](#architecture) · [Engineering](#engineering-highlights) · [Contact](#contact) · [עברית](README.he.md)
 
