@@ -42,7 +42,7 @@ A walk through the real app, screen by screen:
 
 ### Promo video (0:49)
 
-[![Promo video preview](images/promo.gif)](https://sarigetsel.github.io/portfolio/assets/video/matchmaking-promo.mp4)
+[![Promo video preview](images/promo-preview.gif)](https://sarigetsel.github.io/portfolio/assets/video/matchmaking-promo.mp4)
 
 The short version, made for matchmakers. It starts with the problem (names on notes, phone numbers in Excel, forgotten proposals) and shows how the app solves it: everything at a glance, one-click import, automatic matches and strong privacy. It ends with the two-week free trial.
 

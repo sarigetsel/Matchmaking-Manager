@@ -40,7 +40,7 @@
 
 ### סרטון תוכנת השידוכים (0:49)
 
-[![תצוגה מקדימה של סרטון התוכנה](images/promo.gif)](https://sarigetsel.github.io/portfolio/assets/video/matchmaking-promo.mp4)
+[![תצוגה מקדימה של סרטון התוכנה](images/promo-preview.gif)](https://sarigetsel.github.io/portfolio/assets/video/matchmaking-promo.mp4)
 
 הגרסה הקצרה, לשדכניות. הסרטון פותח בבעיה (שמות בפתקים, טלפונים באקסל, הצעות שנשכחות) ומראה איך התוכנה פותרת אותה: הכול במבט אחד, ייבוא בלחיצה, התאמות אוטומטיות ושמירה על פרטיות. בסוף מוצג הניסיון החינמי לשבועיים.
 
